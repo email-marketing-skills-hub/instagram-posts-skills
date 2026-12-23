@@ -1,0 +1,26 @@
+{
+  "name": "instagram-posts-skills",
+  "displayName": "Instagram Posts Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 practical Instagram Posts Agent Skills for static feed post briefs, single-image design, carousel storyboards, captions, educational and product posts, offers, social proof, brand voice, accessibility, and approval-ready publishing handoffs.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/instagram-posts-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Instagram posts",
+    "Instagram carousels",
+    "Instagram captions",
+    "static feed content",
+    "social media design",
+    "organic social",
+    "accessibility",
+    "content brief",
+    "brand voice",
+    "agent skills"
+  ]
+}
