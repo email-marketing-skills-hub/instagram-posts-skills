@@ -1,5 +1,7 @@
 # Instagram Posts Skills - Automations.app
 
+![Instagram static-feed post and carousel creative cover](assets/cover.png)
+
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/instagram-posts-skills).**
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
